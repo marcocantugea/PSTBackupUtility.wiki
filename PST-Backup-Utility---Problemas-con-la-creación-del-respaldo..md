@@ -1,0 +1,1 @@
+El problema más común para la realización del respaldo es el espacio en disco, si no contamos con la cantidad mínima que requiere el archivo PST para realizar el respaldo obtendremos error en la utilidad.
